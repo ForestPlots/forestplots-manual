@@ -1,4 +1,4 @@
-# (PART) Lianas {-}
+# (PART\*) Lianas
 
 # Liana data {#lianas}
 

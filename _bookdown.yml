@@ -8,10 +8,11 @@ delete_merged_file: true
 rmd_files:
   - index.Rmd
   - 01-introduction.Rmd
-  - 03a-digitising-data.Rmd
-  - 03b-data-upload.Rmd
-  - 05a-tree-query-checks.Rmd
-  - 05b-lianas.Rmd
-  - 03c-tree-data-dictionary.Rmd
-  - 05c-liana-data-dictionary.Rmd
+  - 02a-digitising-data.Rmd
+  - 02b-uploading-tree-data.Rmd
+  - 02c-tree-query-checks.Rmd
+  - 02d-uploading-participants.Rmd
+  - 03a-lianas.Rmd
+  - 04a-tree-data-dictionary.Rmd
+  - 04b-liana-data-dictionary.Rmd
   - 09-faq.Rmd

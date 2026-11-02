@@ -1,4 +1,4 @@
-# Data Upload {#data-upload}
+# Uploading Tree Data {#uploading-tree-data}
 
 In this section we assume:
 

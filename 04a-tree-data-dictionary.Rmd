@@ -1,4 +1,4 @@
-# (PART) Resources {-}
+# (PART\*) Resources
 
 # Tree Data Dictionary {#tree-data-dictionary}
 

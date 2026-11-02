@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="" xml:lang="">
+<head>
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>Uploading Participants | ForestPlots.net Training Manual</title>
+  <meta name="description" content="A practical training guide for working with data on ForestPlots.net" />
+  <meta name="generator" content="bookdown 0.48 and GitBook 2.6.7" />
+
+  <meta property="og:title" content="Uploading Participants | ForestPlots.net Training Manual" />
+  <meta property="og:type" content="book" />
+  <meta property="og:image" content="https://github.com/gorsklee/forestplots-manual/images/forestplots-logo.png" />
+  <meta property="og:description" content="A practical training guide for working with data on ForestPlots.net" />
+  <meta name="github-repo" content="gorsklee/forestplots-manual" />
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Uploading Participants | ForestPlots.net Training Manual" />
+  
+  <meta name="twitter:description" content="A practical training guide for working with data on ForestPlots.net" />
+  <meta name="twitter:image" content="https://github.com/gorsklee/forestplots-manual/images/forestplots-logo.png" />
+
+<meta name="author" content="ForestPlots Team" />
+
+
+<meta name="date" content="2026-11-02" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  
+  
+<link rel="prev" href="query-checks.html"/>
+<link rel="next" href="part-lianas.html"/>
+<script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/fuse.js@6.4.6/dist/fuse.min.js"></script>
+<link href="libs/gitbook-2.6.7/css/style.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-table.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-bookdown.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-highlight.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-search.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-fontsettings.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-clipboard.css" rel="stylesheet" />
+
+
+
+
+
+
+
+
+<link href="libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
+<link href="libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
+<script src="libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+<link href="libs/htmltools-fill-0.5.9/fill.css" rel="stylesheet" />
+<script src="libs/htmlwidgets-1.6.4/htmlwidgets.js"></script>
+<link href="libs/datatables-css-0.0.0/datatables-crosstalk.css" rel="stylesheet" />
+<script src="libs/datatables-binding-0.34.0/datatables.js"></script>
+<link href="libs/dt-core-1.13.6/css/jquery.dataTables.min.css" rel="stylesheet" />
+<link href="libs/dt-core-1.13.6/css/jquery.dataTables.extra.css" rel="stylesheet" />
+<script src="libs/dt-core-1.13.6/js/jquery.dataTables.min.js"></script>
+<script src="libs/jszip-1.13.6/jszip.min.js"></script>
+<link href="libs/dt-ext-buttons-1.13.6/css/buttons.dataTables.min.css" rel="stylesheet" />
+<script src="libs/dt-ext-buttons-1.13.6/js/dataTables.buttons.min.js"></script>
+<script src="libs/dt-ext-buttons-1.13.6/js/buttons.html5.min.js"></script>
+<script src="libs/dt-ext-buttons-1.13.6/js/buttons.colVis.min.js"></script>
+<script src="libs/dt-ext-buttons-1.13.6/js/buttons.print.min.js"></script>
+<link href="libs/dt-ext-fixedheader-1.13.6/css/fixedHeader.dataTables.min.css" rel="stylesheet" />
+<script src="libs/dt-ext-fixedheader-1.13.6/js/dataTables.fixedHeader.min.js"></script>
+<link href="libs/nouislider-7.0.10/jquery.nouislider.min.css" rel="stylesheet" />
+<script src="libs/nouislider-7.0.10/jquery.nouislider.min.js"></script>
+<link href="libs/selectize-0.12.0/selectize.bootstrap3.css" rel="stylesheet" />
+<script src="libs/selectize-0.12.0/selectize.min.js"></script>
+<link href="libs/crosstalk-1.2.2/css/crosstalk.min.css" rel="stylesheet" />
+<script src="libs/crosstalk-1.2.2/js/crosstalk.min.js"></script>
+<!-- Google Fonts (optional — remove if offline build needed) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Source+Code+Pro&display=swap" rel="stylesheet">
+
+
+
+<style type="text/css">
+  
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+</style>
+
+<link rel="stylesheet" href="style.css" type="text/css" />
+</head>
+
+<body>
+
+
+
+  <div class="book without-animation with-summary font-size-2 font-family-1" data-basepath=".">
+
+    <div class="book-summary">
+      <nav role="navigation">
+
+<ul class="summary">
+<li><a href="./">ForestPlots.net Training Manual</a></li>
+
+<li class="divider"></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html"><i class="fa fa-check"></i>Welcome</a>
+<ul>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html#about-forestplots.net"><i class="fa fa-check"></i>About ForestPlots.net</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="before-you-start.html"><a href="before-you-start.html"><i class="fa fa-check"></i>Before you start</a></li>
+<li class="part"><span><b>Trees</b></span></li>
+<li class="chapter" data-level="" data-path="digitising-data.html"><a href="digitising-data.html"><i class="fa fa-check"></i>Digitising Data</a>
+<ul>
+<li class="chapter" data-level="" data-path="digitising-data.html"><a href="digitising-data.html#how-to-digitise"><i class="fa fa-check"></i>How to digitise</a></li>
+<li class="chapter" data-level="" data-path="digitising-data.html"><a href="digitising-data.html#verification-checklist"><i class="fa fa-check"></i>Verification Checklist</a></li>
+<li class="chapter" data-level="" data-path="digitising-data.html"><a href="digitising-data.html#next-steps"><i class="fa fa-check"></i>Next steps</a></li>
+<li class="chapter" data-level="" data-path="digitising-data.html"><a href="digitising-data.html#automatically-check-data"><i class="fa fa-check"></i>Automatically check data</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="uploading-tree-data.html"><a href="uploading-tree-data.html"><i class="fa fa-check"></i>Uploading Tree Data</a>
+<ul>
+<li class="chapter" data-level="" data-path="uploading-tree-data.html"><a href="uploading-tree-data.html#data-upload-format"><i class="fa fa-check"></i>Data upload format</a></li>
+<li class="chapter" data-level="" data-path="uploading-tree-data.html"><a href="uploading-tree-data.html#how-to-upload-the-data"><i class="fa fa-check"></i>How to upload the data</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="query-checks.html"><a href="query-checks.html"><i class="fa fa-check"></i>Query Checks</a>
+<ul>
+<li class="chapter" data-level="" data-path="query-checks.html"><a href="query-checks.html#what-are-the-query-checks"><i class="fa fa-check"></i>What are the query checks?</a></li>
+<li class="chapter" data-level="" data-path="query-checks.html"><a href="query-checks.html#step-1-verify-important-plot-information"><i class="fa fa-check"></i>Step 1: Verify important plot information</a></li>
+<li class="chapter" data-level="" data-path="query-checks.html"><a href="query-checks.html#step-2-run-the-query-checks"><i class="fa fa-check"></i>Step 2: Run the query checks</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="uploading-participants.html"><a href="uploading-participants.html"><i class="fa fa-check"></i>Uploading Participants</a>
+<ul>
+<li class="chapter" data-level="" data-path="uploading-participants.html"><a href="uploading-participants.html#what-are-participants"><i class="fa fa-check"></i>What are Participants?</a></li>
+<li class="chapter" data-level="" data-path="uploading-participants.html"><a href="uploading-participants.html#adding-participants-to-forestplots"><i class="fa fa-check"></i>Adding participants to ForestPlots</a></li>
+<li class="chapter" data-level="" data-path="uploading-participants.html"><a href="uploading-participants.html#automatically-import-participants"><i class="fa fa-check"></i>Automatically Import Participants</a>
+<ul>
+<li class="chapter" data-level="" data-path="uploading-participants.html"><a href="uploading-participants.html#things-to-know-before-uploading"><i class="fa fa-check"></i>Things to know before uploading</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="uploading-participants.html"><a href="uploading-participants.html#manually-import-participants"><i class="fa fa-check"></i>Manually Import Participants</a></li>
+<li class="chapter" data-level="" data-path="uploading-participants.html"><a href="uploading-participants.html#copy-participants"><i class="fa fa-check"></i>Copy Participants Between Plot Censuses</a></li>
+</ul></li>
+<li class="part"><span><b>Lianas</b></span></li>
+<li class="chapter" data-level="" data-path="lianas.html"><a href="lianas.html"><i class="fa fa-check"></i>Liana data</a>
+<ul>
+<li class="chapter" data-level="" data-path="lianas.html"><a href="lianas.html#collecting-liana-data"><i class="fa fa-check"></i>Collecting liana data</a></li>
+<li class="chapter" data-level="" data-path="lianas.html"><a href="lianas.html#prepare-data-for-upload"><i class="fa fa-check"></i>Prepare data for upload</a></li>
+<li class="chapter" data-level="" data-path="lianas.html"><a href="lianas.html#upload-data"><i class="fa fa-check"></i>Upload data</a></li>
+<li class="chapter" data-level="" data-path="lianas.html"><a href="lianas.html#sign-off-data"><i class="fa fa-check"></i>Sign off data</a>
+<ul>
+<li class="chapter" data-level="" data-path="lianas.html"><a href="lianas.html#fix-the-inconsistencies-in-the-liana-data"><i class="fa fa-check"></i>Fix the inconsistencies in the liana data</a></li>
+<li class="chapter" data-level="" data-path="lianas.html"><a href="lianas.html#no-inconsistencies-in-the-liana-data"><i class="fa fa-check"></i>No inconsistencies in the liana data</a></li>
+</ul></li>
+<li class="chapter" data-level="" data-path="lianas.html"><a href="lianas.html#all-done"><i class="fa fa-check"></i>All done!</a></li>
+</ul></li>
+<li class="part"><span><b>Resources</b></span></li>
+<li class="chapter" data-level="" data-path="tree-data-dictionary.html"><a href="tree-data-dictionary.html"><i class="fa fa-check"></i>Tree Data Dictionary</a></li>
+<li class="chapter" data-level="" data-path="liana-data-dictionary.html"><a href="liana-data-dictionary.html"><i class="fa fa-check"></i>Liana Data Dictionary</a></li>
+<li class="chapter" data-level="" data-path="faq.html"><a href="faq.html"><i class="fa fa-check"></i>Common Issues &amp; FAQs</a>
+<ul>
+<li class="chapter" data-level="" data-path="faq.html"><a href="faq.html#faq-data-entry"><i class="fa fa-check"></i>Data entry</a></li>
+</ul></li>
+<li class="divider"></li>
+<li><a href="https://forestplots.net" target="_blank">ForestPlots.net</a></li>
+
+</ul>
+
+      </nav>
+    </div>
+
+    <div class="book-body">
+      <div class="body-inner">
+        <div class="book-header" role="navigation">
+          <h1>
+            <i class="fa fa-circle-o-notch fa-spin"></i><a href="./">ForestPlots.net Training Manual</a>
+          </h1>
+        </div>
+
+        <div class="page-wrapper" tabindex="-1" role="main">
+          <div class="page-inner">
+
+            <section class="normal" id="section-">
+<div id="uploading-participants" class="section level1 hasAnchor">
+<h1>Uploading Participants<a href="uploading-participants.html#uploading-participants" class="anchor-section" aria-label="Anchor link to header"></a></h1>
+<p>This section covers everything that you need to know related to participants.</p>
+<div id="what-are-participants" class="section level2 hasAnchor">
+<h2>What are Participants?<a href="uploading-participants.html#what-are-participants" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>In ForestPlots it is possible to upload people who worked on the tree or liana census. Participants can be added one by one for trees and lianas, but <a href="uploading-participants.html#automatically-import-participants">bulk import</a> is only available for trees.</p>
+</div>
+<div id="adding-participants-to-forestplots" class="section level2 hasAnchor">
+<h2>Adding participants to ForestPlots<a href="uploading-participants.html#adding-participants-to-forestplots" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>To add a participant to a tree or liana census, the participant must exist in the database. If the participant exists in the database, skip this section and read about how to <a href="uploading-participants.html#automatically-import-participants">automatically</a> or <a href="uploading-participants.html#manually-import-participants">manually</a> import participants to a census.</p>
+<p>If the participant does not exist in the database, you can add them. To add them, you must have the correct ForestPlots permissions. If you do not have the correct ForestPlots permission, please contact the ForestPlots team to assist you.</p>
+<p>If you do have the correct permissions, you can add a participant by following these steps:</p>
+<ol style="list-style-type: decimal">
+<li>Add the participants as normal in the participants database ie. Admin/Manage paricipants/Add personnel/</li>
+<li>Check if they need to be matched to their user account by selecting Admin/Manage users/match participants (button on the top right)</li>
+<li>Check that the user and participant accounts have the same email and therefore are the same person and then click confirm.</li>
+</ol>
+</div>
+<div id="automatically-import-participants" class="section level2 hasAnchor">
+<h2>Automatically Import Participants<a href="uploading-participants.html#automatically-import-participants" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p><code>Import Participants</code> is a feature available in the <strong>Data Import</strong> section of ForestPlots.net. To be able to use this feature, you must be an Advanced Plot Editor of the plot.</p>
+<p>To bulk import participants, download and complete the <a href="https://secure.forestplots.net/templates/en/ParticipantImportTemplate.xlsx">Import Participants Template</a>.</p>
+<div id="things-to-know-before-uploading" class="section level3 hasAnchor">
+<h3>Things to know before uploading<a href="uploading-participants.html#things-to-know-before-uploading" class="anchor-section" aria-label="Anchor link to header"></a></h3>
+<ul>
+<li><strong>Existing participants are not overwritten.</strong> You can add new names or new roles to existing participants.</li>
+<li><strong>Project Name must match exactly.</strong> The field is not manually matched during upload — for example, entering <code>SECO</code> will automatically match to <code>SECO Humboldt</code>, not <code>SECO-NERC</code>. Check that the correct project has been picked up during upload.</li>
+<li><strong>‘Part of PI Team’ cannot be edited after upload.</strong> If left blank, it is assigned automatically:
+<ul>
+<li><code>YES</code> — if the role is PI, PGH, or Field Leader.</li>
+<li><code>NO</code> — for any other role, or if no role is given.</li>
+</ul></li>
+<li><strong>Role order matters for ‘Part of PI Team’.</strong> If a participant appears multiple times in the file for the same census with different roles, the <em>last</em> role in the file will determine whether they are listed as ‘Part of PI Team’.</li>
+<li><strong>Blank Project Name cannot be filled in retrospectively</strong> unless the Role field in ForestPlots is also blank.</li>
+</ul>
+<p>We recommend only uploading participants once you have all of the information — including their role and project — and that you pay attention to either filling in ‘Part of PI Team’ explicitly, or to the order in which roles appear in the file.</p>
+</div>
+</div>
+<div id="manually-import-participants" class="section level2 hasAnchor">
+<h2>Manually Import Participants<a href="uploading-participants.html#manually-import-participants" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p><em>To be added soon. Contact a member of the ForestPlots team if you need this!</em></p>
+</div>
+<div id="copy-participants" class="section level2 hasAnchor">
+<h2>Copy Participants Between Plot Censuses<a href="uploading-participants.html#copy-participants" class="anchor-section" aria-label="Anchor link to header"></a></h2>
+<p>Follow these steps to copy participant information from one plot census to another.</p>
+<p><strong>Before you begin:</strong> both plots must belong to the same cluster. If you are unsure, check <a href="https://forestplots.net/upload/ManualsEnglish/ForestPlotsManual_2019_sm.pdf">section 5.2.1.1 of the ForestPlots manual</a> or contact a member of the ForestPlots team.</p>
+<ol style="list-style-type: decimal">
+<li><p><strong>Open the plot.</strong> Navigate to the plot you want to copy <em>from</em> and click on the plot name to open it.</p></li>
+<li><p><strong>Go to the census.</strong> Click on the <strong>Censuses</strong> tab, then click the magnifying glass icon next to the census you want to copy from.</p></li>
+<li><p><strong>Check existing participants.</strong> Click the <strong>Participants</strong> tab at the top of the page. If no participants are listed, you must manually add participants to the source census before using the copy function.</p></li>
+<li><p><strong>Copy to the target census.</strong> Click the <strong>COPY TO CLUSTER PLOT CENSUS</strong> button in the top-right corner of the census details page.</p></li>
+<li><p><strong>Choose the target.</strong> Use the dropdown menus to select the target plot and census. The source plot and census are the ones you are currently viewing, for example:</p>
+<ul>
+<li>Copy <em>from</em>: TTT-01 Census 1</li>
+<li>Copy <em>to</em>: TTT-02 Census 2</li>
+</ul>
+<blockquote>
+<p><strong>Warning:</strong> this action will overwrite any participants already in the target census and cannot be undone.</p>
+</blockquote></li>
+<li><p><strong>Confirm the copy.</strong> Once you are satisfied with your selection, proceed. The system will copy participants, their roles, and their project associations.</p></li>
+<li><p><strong>Final check.</strong> Open the target plot census and confirm that all expected participants are present with the correct roles and project assignments.</p></li>
+</ol>
+
+</div>
+</div>
+            </section>
+
+          </div>
+        </div>
+      </div>
+<a href="query-checks.html" class="navigation navigation-prev " aria-label="Previous page"><i class="fa fa-angle-left"></i></a>
+<a href="part-lianas.html" class="navigation navigation-next " aria-label="Next page"><i class="fa fa-angle-right"></i></a>
+    </div>
+  </div>
+<script src="libs/gitbook-2.6.7/js/app.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/clipboard.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-search.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-sharing.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-fontsettings.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-bookdown.js"></script>
+<script src="libs/gitbook-2.6.7/js/jquery.highlight.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-clipboard.js"></script>
+<script>
+gitbook.require(["gitbook"], function(gitbook) {
+gitbook.start({
+  "sharing": {
+    "github": true,
+    "facebook": false,
+    "twitter": false,
+    "linkedin": false,
+    "weibo": false,
+    "instapaper": false,
+    "vk": false,
+    "whatsapp": false,
+    "all": ["facebook", "twitter", "linkedin", "weibo", "instapaper"]
+  },
+  "fontsettings": {
+    "theme": "white",
+    "family": "sans",
+    "size": 2
+  },
+  "edit": {
+    "link": null,
+    "text": null
+  },
+  "history": {
+    "link": null,
+    "text": null
+  },
+  "view": {
+    "link": null,
+    "text": null
+  },
+  "download": null,
+  "search": {
+    "engine": "fuse",
+    "options": null
+  },
+  "toc": {
+    "collapse": "section"
+  }
+});
+});
+</script>
+
+</body>
+
+</html>

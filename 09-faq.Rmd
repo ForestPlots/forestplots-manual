@@ -79,6 +79,25 @@ You can also download a Plot Dump and find the tree and Tree ID there.
 
 </details>
 <br>
+
+<details>
+<summary>What do I do if a stem died last census and the stem is still dead in the current census?</summary>
+<br>
+If you have a stem that died last census and is still dead, then there is no new information to upload for this tree. Therefore, leave all of the columns from the current census blank.
+
+Since no new information was added, you will not upload this stem. Instead, you should remove this stem and the entire row from the Excel file. 
+
+If you want to record somewhere that this stem was confirmed dead in this census, you will need to add this information to the census notes of the previous census. You can add this information by modifying the census notes in the ForestPlots platform or by leaving a comment in the current census notes to notify the person uploading the data for you that you would like this information recorded.
+</details>
+<br>
+
+<details>
+<summary>What do I do if a stem died last census and is alive in the current census?</summary>
+<br>
+A stem that died last census and alive in the current census is called a 'back-to-life' stem. For back-to-life stems, it is important that you confirm with the field sheets that the stem was actually recorded as dead last census. If so, you should treat the stem as normal and make a note of this as there are pieces you will have to confirm before/during upload. (FAQ to be added about data upload and what to do for back to life stems).
+</details>
+<br>
+
 **Have a question? Reach out to the ForestPlots team, and we can answer your question and add it here to help others in the future!**
 
 ---

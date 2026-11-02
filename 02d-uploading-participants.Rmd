@@ -1,0 +1,66 @@
+# Uploading Participants {#uploading-participants}
+
+This section covers everything that you need to know related to participants.
+
+## What are Participants?
+
+In ForestPlots it is possible to upload people who worked on the tree or liana census. Participants can be added one by one for trees and lianas, but [bulk import](#automatically-import-participants) is only available for trees.
+
+## Adding participants to ForestPlots
+
+To add a participant to a tree or liana census, the participant must exist in the database. If the participant exists in the database, skip this section and read about how to [automatically](#automatically-import-participants) or [manually](#manually-import-participants) import participants to a census. 
+
+If the participant does not exist in the database, you can add them. To add them, you must have the correct ForestPlots permissions. If you do not have the correct ForestPlots permission, please contact the ForestPlots team to assist you. 
+
+If you do have the correct permissions, you can add a participant by following these steps:
+
+1. Add the participants as normal in the participants database ie. Admin/Manage paricipants/Add personnel/
+2. Check if they need to be matched to their user account by selecting Admin/Manage users/match participants (button on the top right)
+3. Check that the user and participant accounts have the same email and therefore are the same person and then click confirm. 
+
+
+## Automatically Import Participants {#automatically-import-participants}
+
+`Import Participants` is a feature available in the **Data Import** section of ForestPlots.net. To be able to use this feature, you must be an Advanced Plot Editor of the plot. 
+
+To bulk import participants, download and complete the [Import Participants Template](https://secure.forestplots.net/templates/en/ParticipantImportTemplate.xlsx).
+
+### Things to know before uploading
+
+* **Existing participants are not overwritten.** You can add new names or new roles to existing participants.
+* **Project Name must match exactly.** The field is not manually matched during upload — for example, entering `SECO` will automatically match to `SECO Humboldt`, not `SECO-NERC`. Check that the correct project has been picked up during upload.
+* **'Part of PI Team' cannot be edited after upload.** If left blank, it is assigned automatically:
+    * `YES` — if the role is PI, PGH, or Field Leader.
+    * `NO` — for any other role, or if no role is given.
+* **Role order matters for 'Part of PI Team'.** If a participant appears multiple times in the file for the same census with different roles, the *last* role in the file will determine whether they are listed as 'Part of PI Team'.
+* **Blank Project Name cannot be filled in retrospectively** unless the Role field in ForestPlots is also blank.
+
+We recommend only uploading participants once you have all of the information — including their role and project — and that you pay attention to either filling in 'Part of PI Team' explicitly, or to the order in which roles appear in the file.
+
+## Manually Import Participants {#manually-import-participants}
+
+*To be added soon. Contact a member of the ForestPlots team if you need this!*
+
+## Copy Participants Between Plot Censuses {#copy-participants}
+
+Follow these steps to copy participant information from one plot census to another.
+
+**Before you begin:** both plots must belong to the same cluster. If you are unsure, check [section 5.2.1.1 of the ForestPlots manual](https://forestplots.net/upload/ManualsEnglish/ForestPlotsManual_2019_sm.pdf) or contact a member of the ForestPlots team.
+
+1. **Open the plot.** Navigate to the plot you want to copy *from* and click on the plot name to open it.
+
+2. **Go to the census.** Click on the **Censuses** tab, then click the magnifying glass icon next to the census you want to copy from.
+
+3. **Check existing participants.** Click the **Participants** tab at the top of the page. If no participants are listed, you must manually add participants to the source census before using the copy function.
+
+4. **Copy to the target census.** Click the **COPY TO CLUSTER PLOT CENSUS** button in the top-right corner of the census details page.
+
+5. **Choose the target.** Use the dropdown menus to select the target plot and census. The source plot and census are the ones you are currently viewing, for example:
+    * Copy *from*: TTT-01 Census 1
+    * Copy *to*: TTT-02 Census 2
+
+    > **Warning:** this action will overwrite any participants already in the target census and cannot be undone.
+
+6. **Confirm the copy.** Once you are satisfied with your selection, proceed. The system will copy participants, their roles, and their project associations.
+
+7. **Final check.** Open the target plot census and confirm that all expected participants are present with the correct roles and project assignments.

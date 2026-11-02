@@ -1,4 +1,4 @@
-# (PART) Trees {-}
+# (PART\*) Trees
 
 # Digitising Data {#digitising-data}
 
@@ -60,7 +60,7 @@ Common issues and formatting requirements for these columns are described in the
 
 ## Next steps
 
-Once you have verified all columns and corrected any issues, you are ready to upload the data. Either send the spreadsheet to a member of the ForestPlots team or visit the [Data Upload](#data-upload) section to upload the data yourself. 
+Once you have verified all columns and corrected any issues, you are ready to upload the data. Either send the spreadsheet to a member of the ForestPlots team or visit the [Uploading Tree Data](#uploading-tree-data) section to upload the data yourself. 
 
 > [!IMPORTANT]
 > You can only upload data yourself after a ForestPlots' team member has trained you. You also need the right level of permissions to upload data which you will receive after training. If you'd like to upload your own data, please contact a member of the ForestPlots team.*

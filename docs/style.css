@@ -48,6 +48,27 @@ h1.title {
   padding-left: 0.75rem;
 }
 
+/* Part headings: underlined, uppercase section labels */
+.book .book-summary ul.summary li.part {
+  margin: 1.25rem 15px 0.25rem 15px;
+  padding: 0 0 0.3rem 0;
+  border-bottom: 2px solid var(--fp-green-light);
+}
+
+.book .book-summary ul.summary li.part > span {
+  display: block;
+  padding: 0;
+  color: var(--fp-green);
+  font-size: 0.8em;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* Indent chapters that sit under a part */
+.book .book-summary ul.summary li.part ~ li.chapter {
+  padding-left: 12px;
+}
+
 /* ── Tables ──────────────────────────────────────────────────────────── */
 table {
   width: 100%;
