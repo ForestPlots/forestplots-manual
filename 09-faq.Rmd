@@ -27,9 +27,9 @@ Therefore, fill in the New Tag No column for all new recruits or when a stem's t
 <details>
 <summary>Do I need to add an `original identification` column?</summary>
 <br>
-Yes! The `original identification` column enables you to write the identification that was recorded in the field. 
+Yes! The `original identification` column enables you to write the identification that was originally recorded in the field during the first census it was identified. 
 
-The Family and Species columns take a very specific format using indet for unknown parts of the taxonomy. Therefore, the original identification column gives you a place to record the identification exactly as it was recorded in the field, even if it is not a certified species according to World Flora Online.
+The Family and Species columns take a very specific format using indet for unknown parts of the taxonomy. However, the original identification column gives you a place to record the identification exactly as it was recorded in the field, even if it is not a certified species according to World Flora Online.
 
 </details>
 
