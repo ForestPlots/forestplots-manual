@@ -13,6 +13,7 @@ rmd_files:
   - 02c-tree-query-checks.Rmd
   - 02d-uploading-participants.Rmd
   - 03a-lianas.Rmd
+  - 05a-soil.Rmd
   - 04a-tree-data-dictionary.Rmd
   - 04b-liana-data-dictionary.Rmd
   - 09-faq.Rmd
