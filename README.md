@@ -6,7 +6,7 @@ It is currently under construction and not complete.
 
 ## Contributing
 
-Currently, the ForestPlots team is managing this manual. If you would like to contribute, please contact a member of ForestPlots.
+Currently, the ForestPlots team is managing this manual. If you would like to contribute, please contact a member of ForestPlots. To work this repository, you must have the following packages installed: `DT`, `bookdown`, and `here`.
 
 ## Licence
 
